@@ -141,6 +141,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## Prefix Sum
@@ -152,6 +153,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
 |  |
@@ -165,6 +167,7 @@ Happy Coding! 🚀
 ## Number Theory
 |  |
 | ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bracket Sequences
 |  |
@@ -175,4 +178,24 @@ Happy Coding! 🚀
 | ------- |
 | [0155-min-stack](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0155-min-stack) |
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
