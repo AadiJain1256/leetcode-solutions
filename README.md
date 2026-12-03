@@ -96,6 +96,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 ## Sorting
 |  |
 | ------- |
@@ -112,6 +113,7 @@ Happy Coding! 🚀
 | [0217-contains-duplicate](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Greedy
@@ -145,6 +147,7 @@ Happy Coding! 🚀
 | [0003-longest-substring-without-repeating-characters](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 ## Math
 |  |
@@ -172,6 +175,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Enumeration
