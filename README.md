@@ -110,6 +110,7 @@ Happy Coding! 🚀
 | [0217-contains-duplicate](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
+| [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Greedy
 |  |
@@ -140,6 +141,7 @@ Happy Coding! 🚀
 | ------- |
 | [0020-valid-parentheses](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
+| [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 ## Math
 |  |
 | ------- |
@@ -159,6 +161,7 @@ Happy Coding! 🚀
 | [0074-search-a-2d-matrix](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
 | [0704-binary-search](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
+| [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 ## Sliding Window
@@ -183,6 +186,7 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0155-min-stack) |
+| [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 ## Combinatorics
 |  |
