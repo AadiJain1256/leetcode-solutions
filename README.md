@@ -96,6 +96,7 @@ Happy Coding! 🚀
 | [0011-container-with-most-water](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0042-trapping-rain-water) |
+| [0142-linked-list-cycle-ii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
@@ -111,6 +112,7 @@ Happy Coding! 🚀
 | ------- |
 | [0001-two-sum](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0142-linked-list-cycle-ii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0560-subarray-sum-equals-k](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0560-subarray-sum-equals-k) |
@@ -223,4 +225,12 @@ Happy Coding! 🚀
 |  |
 | ------- |
 | [0074-search-a-2d-matrix](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0074-search-a-2d-matrix) |
+## Linked List
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0142-linked-list-cycle-ii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 <!---LeetCode Topics End-->
