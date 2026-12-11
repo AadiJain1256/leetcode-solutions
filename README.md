@@ -159,6 +159,7 @@ Happy Coding! 🚀
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1201-ugly-number-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1201-ugly-number-iii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -232,6 +233,7 @@ Happy Coding! 🚀
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0142-linked-list-cycle-ii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0143-reorder-list) |
 ## Floyd's Cycle Finding Algorithm
@@ -241,5 +243,6 @@ Happy Coding! 🚀
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0002-add-two-numbers) |
 | [0143-reorder-list](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
