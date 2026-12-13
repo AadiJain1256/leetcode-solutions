@@ -158,6 +158,7 @@ Happy Coding! 🚀
 | [0242-valid-anagram](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0242-valid-anagram) |
 | [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
+| [1844-replace-all-digits-with-characters](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
