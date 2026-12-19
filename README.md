@@ -89,6 +89,7 @@ Happy Coding! 🚀
 | [0875-koko-eating-bananas](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0875-koko-eating-bananas) |
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2256-minimum-average-difference](https://github.com/AadiJain1256/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -102,6 +103,7 @@ Happy Coding! 🚀
 | [0143-reorder-list](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0143-reorder-list) |
 | [0287-find-the-duplicate-number](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0287-find-the-duplicate-number) |
 | [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -159,6 +161,7 @@ Happy Coding! 🚀
 | [0567-permutation-in-string](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0567-permutation-in-string) |
 | [0981-time-based-key-value-store](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0981-time-based-key-value-store) |
 | [1844-replace-all-digits-with-characters](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
