@@ -90,6 +90,7 @@ Happy Coding! 🚀
 | [1357-apply-discount-every-n-orders](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1357-apply-discount-every-n-orders) |
 | [1838-frequency-of-the-most-frequent-element](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1838-frequency-of-the-most-frequent-element) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/AadiJain1256/leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/AadiJain1256/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 | [2256-minimum-average-difference](https://github.com/AadiJain1256/leetcode-solutions/tree/master/2256-minimum-average-difference) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3411-maximum-subarray-with-equal-products) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AadiJain1256/leetcode-solutions/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -146,12 +147,14 @@ Happy Coding! 🚀
 | [0155-min-stack](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0155-min-stack) |
 | [0739-daily-temperatures](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/AadiJain1256/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## Monotonic Stack
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0739-daily-temperatures) |
 | [0853-car-fleet](https://github.com/AadiJain1256/leetcode-solutions/tree/master/0853-car-fleet) |
+| [2104-sum-of-subarray-ranges](https://github.com/AadiJain1256/leetcode-solutions/tree/master/2104-sum-of-subarray-ranges) |
 ## String
 |  |
 | ------- |
